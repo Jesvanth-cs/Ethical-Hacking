@@ -1,0 +1,179 @@
+
+Cybersecurity and Ethical Hacking: Core Principles
+What Is Cybersecurity?
+Cybersecurity is the practice of protecting computers, networks, applications, and data from unauthorized access, attacks, damage, or theft. Its goal is to ensure that digital systems remain secure, reliable, and trustworthy.
+Cybersecurity involves:
+Protecting sensitive information
+Preventing unauthorized access
+Detecting attacks and vulnerabilities
+Responding to security incidents
+Recovering from disruptions
+What Is Ethical Hacking?
+Ethical hacking is the authorized practice of testing systems, networks, or applications to identify security weaknesses before malicious attackers can exploit them.
+Ethical hackers:
+Obtain permission before testing
+Follow legal and organizational rules
+Document vulnerabilities
+Recommend fixes and improvements
+Help strengthen security defenses
+The process often includes:
+Reconnaissance (information gathering)
+Scanning and enumeration
+Vulnerability assessment
+Exploitation (authorized testing)
+Reporting and remediation
+Types of Hackers
+1. White Hat Hackers (Ethical Hackers)
+White hat hackers work legally to improve security.
+Characteristics:
+Have authorization
+Follow ethical guidelines
+Help organizations identify vulnerabilities
+Example: A security consultant performing a penetration test for a company.
+2. Black Hat Hackers
+Black hat hackers exploit vulnerabilities for personal gain or malicious purposes.
+Motivations:
+Financial theft
+Data theft
+Espionage
+Sabotage
+Example: A criminal stealing customer credit card information.
+3. Gray Hat Hackers
+Gray hat hackers operate between white and black hats.
+Characteristics:
+May access systems without permission
+Usually do not intend significant harm
+Still may violate laws or policies
+Example: Discovering a vulnerability in a website and reporting it without prior authorization.
+4. Script Kiddies
+Individuals who use existing hacking tools without fully understanding how they work.
+Characteristics:
+Limited technical knowledge
+Rely on publicly available tools
+Often seek attention or experimentation
+5. Hacktivists
+Hackers motivated by political, social, or ideological causes.
+Activities may include:
+Website defacement
+Data leaks
+Service disruptions
+6. State-Sponsored Hackers
+Groups supported by governments to conduct cyber operations.
+Objectives:
+Intelligence gathering
+Cyber espionage
+Infrastructure disruption
+7. Insider Threats
+Employees, contractors, or trusted individuals who misuse access.
+Risks:
+Data theft
+Sabotage
+Accidental security breaches
+The CIA Triad
+The CIA Triad is one of the most important security models. It consists of:
+1. Confidentiality
+Confidentiality ensures that information is accessible only to authorized individuals.
+Examples
+Password protection
+Encryption
+Access controls
+Multi-factor authentication (MFA)
+Threats
+Data breaches
+Unauthorized access
+Eavesdropping
+Scenario
+A hospital protects patient records so only authorized medical staff can access them.
+2. Integrity
+Integrity ensures that data remains accurate, complete, and unaltered.
+Examples
+Hashing
+Digital signatures
+File integrity monitoring
+Version control
+Threats
+Unauthorized modifications
+Data corruption
+Malware tampering
+Scenario
+A banking system ensures account balances cannot be altered without authorization.
+3. Availability
+Availability ensures systems and data are accessible when needed.
+Examples
+Backup systems
+Redundant servers
+Disaster recovery plans
+Load balancing
+Threats
+Hardware failures
+Distributed Denial-of-Service (DDoS) attacks
+Ransomware
+Scenario
+An online shopping platform remains operational during peak traffic periods.
+CIA Triad Summary
+PrincipleGoalExample ThreatConfidentialityPrevent unauthorized accessData breachIntegrityPrevent unauthorized changesData tamperingAvailabilityEnsure access when neededDDoS attackCommon Cybersecurity Threats
+1. Malware
+Malware (malicious software) is software designed to damage, disrupt, or gain unauthorized access to systems.
+Types of Malware
+Virus
+Attaches itself to legitimate files and spreads when those files are executed.
+Worm
+Self-replicates and spreads automatically across networks.
+Trojan Horse
+Disguises itself as legitimate software while performing malicious actions.
+Spyware
+Secretly collects user information and activity.
+Adware
+Displays unwanted advertisements and may track user behavior.
+Impact
+Data theft
+System slowdown
+Unauthorized access
+Financial losses
+2. Phishing
+Phishing is a social engineering attack where attackers trick users into revealing sensitive information.
+Common Methods
+Fake emails
+Fraudulent websites
+SMS messages (smishing)
+Voice calls (vishing)
+Example
+An attacker sends an email pretending to be a bank, asking users to log in through a fake website.
+Impact
+Credential theft
+Identity theft
+Financial fraud
+Unauthorized access
+Warning Signs
+Urgent requests
+Suspicious links
+Poor grammar
+Unexpected attachments
+3. Ransomware
+Ransomware is malware that encrypts files or systems and demands payment for restoration.
+Attack Process
+Initial infection
+File encryption
+Ransom demand
+Possible data leak threats
+Impact
+Loss of access to data
+Business disruption
+Financial damage
+Reputational harm
+Prevention
+Regular backups
+Security updates
+Employee awareness training
+Strong access controls
+How These Threats Affect the CIA Triad
+ThreatConfidentialityIntegrityAvailabilityMalwareCan steal dataCan alter filesCan crash systemsPhishingSteals credentialsEnables unauthorized changesMay lead to service disruptionRansomwareMay expose dataCan modify/encrypt filesPrevents access to systemsKey Takeaways
+Cybersecurity protects systems, networks, and data from digital threats.
+Ethical hackers legally identify vulnerabilities to improve security.
+Hackers can be white hat, black hat, gray hat, script kiddies, hacktivists, state-sponsored actors, or insiders.
+The CIA Triad forms the foundation of information security:
+Confidentiality → Protect data from unauthorized access.
+Integrity → Ensure data remains accurate and trustworthy.
+Availability → Ensure systems remain accessible.
+Major threats such as malware, phishing, and ransomware can compromise one or more elements of the CIA Triad and cause significant operational, financial, and reputational damage.
+Understanding these concepts provides the foundation for more advanced topics such as network security, penetration testing, incident response, vulnerability management, and digital forensics.
